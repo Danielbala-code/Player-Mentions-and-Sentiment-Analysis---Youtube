@@ -1,0 +1,15 @@
+{
+  "competition": "English Championship",
+  "club_focus": "West Ham United",
+  "selection": "Purposive six-video transfer-discussion case study selected from two saved metadata searches before reading/scoring comments. English-language, November 2026, long-form videos explicitly discussing West Ham January plans, player interest, or fees, with available comments. Excludes short clips, unrelated clubs, generic highlights and non-English videos. Source/channel coverage is incomplete; not a representative club/league/fan survey. Some selected channels share the Hammers Chat brand and are not independent corroboration.",
+  "discovery_file": "data/discovery_20261201T025616731784Z/candidates.csv",
+  "selection_order": "Metadata-based selection was written before collection began; collection start/completion and response hashes are in the snapshot manifest.",
+  "videos": [
+    {"video_id":"6UKWx5g-6nw","source_type":"Supporter media","source_group":"The West Ham Way","reason":"Latest title explicitly discusses transfer links, player availability claims and goalkeeper interest."},
+    {"video_id":"WqWYaCi3eZg","source_type":"Supporter media","source_group":"West Ham Voice","reason":"Title connects January priorities and claimed player availability."},
+    {"video_id":"yFqwTzq95vc","source_type":"Supporter media","source_group":"Hammers Chat","reason":"Player-specific reported offer discussion; no assumption the alleged offer is verified."},
+    {"video_id":"9AMcQWkJm3U","source_type":"Supporter media","source_group":"Hammers Chat","reason":"January planning discussion for contextual comparison, not a performance/fee label."},
+    {"video_id":"wx14Y5T4D4Y","source_type":"Supporter media","source_group":"Hammers Chat","reason":"Explicit currency and player-fee headline; useful for testing contextual monetary-expression extraction."},
+    {"video_id":"COTz100dhuA","source_type":"Supporter media","source_group":"Hammers Chat","reason":"Second date of same player-fee topic; repeated narrative cannot establish independent confirmation."}
+  ]
+}

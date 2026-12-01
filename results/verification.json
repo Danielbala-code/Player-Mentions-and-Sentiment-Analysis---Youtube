@@ -1,0 +1,11 @@
+{
+  "unit_tests": 30,
+  "app_test": "initial load, text filter, player filter and review save passed",
+  "raw_records": 675,
+  "eligible_comments": 348,
+  "mention_pairs": 130,
+  "matched_comments": 117,
+  "feature_rows": 30,
+  "human_labels_confirmed": 0,
+  "ai_draft_pairs": 15
+}

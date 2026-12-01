@@ -1,0 +1,14 @@
+.env
+.env.*
+vendor/
+node_modules/
+data/
+reviews/
+outputs/
+__pycache__/
+.streamlit/secrets.toml
+*.log
+.browser-test/
+.test_tmp/
+github_release/
+*.zip

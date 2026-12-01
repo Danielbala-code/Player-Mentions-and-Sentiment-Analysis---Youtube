@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "raw_response_hashes_checked": 128,
+  "video_metadata_rows_checked": 6,
+  "top_level_video_links_checked": 427,
+  "reply_parent_and_video_links_checked": 248,
+  "total_source_rows_reconciled": 675,
+  "six_hour_cohort_rows": 348,
+  "stance_sample_video_links_checked": 20,
+  "wording_and_publication_edit_timestamps_match_saved_responses": true,
+  "method": "Top-level response snippet.videoId checked against request; replies checked through response parentId and that parent video. No new API collection.",
+  "timing": "UTC comment publication in [video publication, video publication+6h); latest edits before cutoff; collection after mature cutoff.",
+  "scope": "Checks saved API-returned content at capture; cannot recover deleted/hidden comments or independently verify transfer claims."
+}

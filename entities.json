@@ -1,0 +1,7 @@
+[
+  {"entity_id":"local:arne-engels","name":"Arne Engels","kind":"player","aliases":["Arne Engels","Engels"]},
+  {"entity_id":"local:tomas-soucek","name":"Tomáš Souček","kind":"player","aliases":["Tomas Soucek","Tomáš Souček","Soucek"]},
+  {"entity_id":"local:jarrod-bowen","name":"Jarrod Bowen","kind":"player","aliases":["Jarrod Bowen","Bowen"]},
+  {"entity_id":"local:jadon-sancho","name":"Jadon Sancho","kind":"player","aliases":["Jadon Sancho","Sancho"]},
+  {"entity_id":"local:nick-pope","name":"Nick Pope","kind":"player","aliases":["Nick Pope","Pope"],"video_ids":["6UKWx5g-6nw"],"exclude_phrases":["Tim Pope"],"note":"Surname matches are candidates for review. The observed Tim Pope reference is withheld as an identity conflict, even though the context may be a misspelling."}
+]
